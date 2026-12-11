@@ -1,0 +1,129 @@
+.block-container {
+    border: 1px solid black;
+    margin: 20px;
+    margin-bottom: 60px;
+    padding: 20px;
+    display: black
+}
+
+span {
+    border: 1px solid black;
+    margin: 20px;
+    padding: 40px;
+    display: black;
+
+}
+
+.relative-block {
+    border: 1px solid black;
+    margin: 20px;
+    height: 100px;
+    width: 200px;
+    top: 20px;
+    left: 40px;
+    position: relative;
+}
+
+.absolute-block {
+    border: 1px solid black;
+    height: 100px;
+    width: 200px;
+    top: 20px;
+    left: 40px;
+    position: absolute;
+}
+
+.flex-item {
+    background-color: rgb(115, 112, 112);
+    color: black;
+    padding: 30px;
+    border: 1px solid #000;
+    width: 500px;
+    border-radius: 6px;
+}
+
+
+.flex-container {
+    border-radius: 10px;
+    /* for the horizontal */
+    display: flex;
+
+    /* for direction  */
+    flex-direction: row-reverse;
+
+    /* allow for next line */
+    flex-wrap: wrap;
+
+    /* for gap */
+    gap: 20px;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 400px;
+
+    background-color: rgb(97, 95, 98);
+}
+
+
+.grid-item {
+    background-color: rgb(232, 177, 75);
+    color: white;
+    padding: 30px;
+    border: 1px solid #000;
+    display: flex;
+    align-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.grid-container {
+    display: grid;
+
+    /* arrange column */
+    grid-template-columns: 1fr 2fr 1fr;
+
+    /* arrange rows */
+    grid-template-rows: repeat(2, 120px);
+
+    gap: 20px;
+
+    justify-content: center;
+}
+
+button {
+    padding: 10px;
+    background-color: skyblue;
+    border: 1px solid black;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+input:focus {
+    border: chartreuse;
+}
+
+.box-ope {
+    height: 100px;
+    width: 100px;
+    border: 1px solid#000;
+    background-color: blue;
+    /* transform: translate(100px,90px); */
+    /* transform: rotate(20deg); */
+    /* transform: scale(1.5); */
+    /* transform: skew(20deg); */
+    transition: transform width 900 ease-in 2000;
+    transition-delay: 2000ms;
+
+}
+
+.box-ope:hover {
+    transform: translateX(400px);
+}
+
+/* *{
+    background: linear-gradient(to right,rgb(24, 24, 140),black)
+} */
